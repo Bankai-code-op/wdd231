@@ -35,8 +35,8 @@
     --shadow-md: 0 4px 16px #0f172a1c
 }
 
-.member-card .website:hover,
-.member-card .website:focus-visible {
+.member-card a.website:hover,
+.member-card a.website:focus-visible {
     color: var(--clr-link-hover);
     outline-color: var(--clr-link-hover)
 }

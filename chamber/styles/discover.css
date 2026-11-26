@@ -1,0 +1,240 @@
+.discover-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.discover-intro h1 {
+  color: var(--clr-primary);
+  border-bottom: 3px solid var(--clr-secondary);
+  padding-bottom: .35rem;
+  margin-bottom: .5rem;
+  font-size: 1.7rem;
+}
+
+.discover-intro > p:last-child {
+  color: var(--clr-text-muted);
+}
+
+.visit-message {
+  padding: .8rem 1rem;
+  border-left: 4px solid var(--clr-secondary);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--clr-banner-bg);
+  color: var(--clr-primary);
+  font-weight: 700;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "museum"
+    "kabwata"
+    "freedom"
+    "munda"
+    "kalimba"
+    "cathedral"
+    "market"
+    "university";
+  gap: 1rem;
+}
+
+.discover-card--museum {
+  grid-area: museum;
+}
+
+.discover-card--kabwata {
+  grid-area: kabwata;
+}
+
+.discover-card--freedom {
+  grid-area: freedom;
+}
+
+.discover-card--munda {
+  grid-area: munda;
+}
+
+.discover-card--kalimba {
+  grid-area: kalimba;
+}
+
+.discover-card--cathedral {
+  grid-area: cathedral;
+}
+
+.discover-card--market {
+  grid-area: market;
+}
+
+.discover-card--university {
+  grid-area: university;
+}
+
+.discover-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "title"
+    "figure"
+    "description"
+    "address"
+    "button"
+    "details";
+  align-content: start;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+  background: var(--clr-bg-card);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.discover-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.discover-card h2 {
+  grid-area: title;
+  color: var(--clr-primary);
+  font-size: 1.25rem;
+}
+
+.discover-card figure {
+  grid-area: figure;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.discover-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+@media screen and (min-width: 641px) and (hover: hover) and (pointer: fine) {
+  .discover-card img {
+    transition: transform .25s ease, filter .25s ease;
+  }
+
+  .discover-card img:hover {
+    transform: scale(1.06);
+    filter: saturate(1.2) contrast(1.05);
+  }
+}
+
+.discover-card figcaption {
+  margin-top: .3rem;
+  font-size: .7rem;
+  line-height: 1.35;
+  color: var(--clr-text-muted);
+}
+
+.discover-card figcaption a {
+  color: var(--clr-text-muted);
+}
+
+.discover-description {
+  grid-area: description;
+}
+
+.discover-card address {
+  grid-area: address;
+  color: var(--clr-text-muted);
+  font-size: .9rem;
+  font-style: italic;
+}
+
+.discover-card button {
+  grid-area: button;
+  width: 100%;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--clr-primary-dark);
+  color: var(--clr-white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.discover-card button:hover,
+.discover-card button:focus-visible {
+  background: var(--clr-link-hover);
+}
+
+.discover-card button:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 3px;
+}
+
+.discover-tip {
+  grid-area: details;
+  padding: .75rem;
+  border-left: 3px solid var(--clr-secondary);
+  background: var(--clr-banner-bg);
+  color: var(--clr-text-muted);
+  font-size: .9rem;
+}
+
+.discover-status {
+  grid-column: 1 / -1;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .discover-main {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "museum museum"
+      "kabwata freedom"
+      "munda kalimba"
+      "cathedral market"
+      "university university";
+    gap: 1.25rem;
+  }
+
+  .discover-card--museum,
+  .discover-card--university {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    grid-template-areas:
+      "title title"
+      "figure description"
+      "address description"
+      "button button"
+      "details details";
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "museum kabwata"
+      "freedom munda"
+      "kalimba cathedral"
+      "market university";
+    gap: 1.5rem;
+  }
+
+  .discover-card {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    grid-template-areas:
+      "title title"
+      "figure description"
+      "address description"
+      "button button"
+      "details details";
+    gap: .75rem 1rem;
+  }
+}

@@ -19,12 +19,22 @@ async function fetchMembers() {
   return data.members;
 }
 
+function getWebsiteHost(website) {
+  const url = new URL(website);
+  return url.hostname.endsWith('.example.com')
+    ? null
+    : url.hostname.replace(/^www\./, '');
+}
+
 function buildCard(member, isFirstCard) {
   const { name, address, phone, website, image, membershipLevel,
           tagline, industry, founded } = member;
 
   const level    = LEVEL_MAP[membershipLevel] ?? LEVEL_MAP[1];
-  const hostname = new URL(website).hostname.replace(/^www\./, '');
+  const hostname = getWebsiteHost(website);
+  const websiteMarkup = hostname
+    ? `<a class="website" href="${website}" target="_blank" rel="noopener noreferrer">${hostname}</a>`
+    : '<p class="website">Website information coming soon.</p>';
 
   const article = document.createElement('article');
   article.classList.add('member-card');
@@ -42,9 +52,7 @@ function buildCard(member, isFirstCard) {
     <p class="industry">${industry}</p>
     <address>${address}</address>
     <p class="phone">${phone}</p>
-    <a class="website" href="${website}" target="_blank" rel="noopener noreferrer">
-      ${hostname}
-    </a>
+    ${websiteMarkup}
     <p class="tagline">"${tagline}"</p>
     <p class="founded">Est. ${founded}</p>
     <span class="membership-level ${level.css}">${level.label}</span>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website plan for Spinzol Beats, an independent beat producer's catalog and licensing site.">
+  <meta name="author" content="Mike Chishala">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Plan | Sound Atlas">
+  <meta property="og:description" content="Planning the website for Sound Atlas, featuring original beats and licensing information.">
+  <title>Website Plan | Sound Atlas</title>
+
+  <style>
+    :root {
+      --color-background: #171717;
+      --color-surface: #25272a;
+      --color-paper: #f5f5f0;
+      --color-lime: #b7f34a;
+      --color-slate: #33363a;
+      --color-muted: #c5c7c9;
+      --font-heading: "Arial Black", Arial, sans-serif;
+      --font-body: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 1000px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 1rem;
+      background: var(--color-background);
+      color: var(--color-paper);
+      font-family: var(--font-body);
+      line-height: 1.65;
+    }
+
+    header {
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-bottom: 5px solid var(--color-lime);
+      background: var(--color-surface);
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: var(--color-lime);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--font-heading);
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin: .25rem 0;
+      font-size: clamp(2rem, 7vw, 3.5rem);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--color-lime);
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+
+    main {
+      display: grid;
+      gap: 1rem;
+    }
+
+    section {
+      padding: 1.25rem;
+      border: 1px solid var(--color-slate);
+      border-radius: .5rem;
+      background: var(--color-surface);
+    }
+
+    .swatch-list,
+    .font-list {
+      display: grid;
+      gap: .75rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .swatch-list li,
+    .font-list li {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+    }
+
+    .swatch {
+      width: 3rem;
+      height: 3rem;
+      flex: 0 0 3rem;
+      border: 1px solid var(--color-muted);
+      border-radius: .25rem;
+    }
+
+    .swatch-background {
+      background: var(--color-background);
+    }
+
+    .swatch-paper {
+      background: var(--color-paper);
+    }
+
+    .swatch-lime {
+      background: var(--color-lime);
+    }
+
+    .swatch-slate {
+      background: var(--color-slate);
+    }
+
+    .heading-example {
+      font-family: var(--font-heading);
+    }
+
+    .body-example {
+      font-family: var(--font-body);
+    }
+
+    .scenario-list {
+      padding-left: 1.25rem;
+    }
+
+    .scenario-list li + li {
+      margin-top: .5rem;
+    }
+
+    .sketch-space {
+      min-height: 12rem;
+      padding: 1rem;
+      border: 2px dashed var(--color-muted);
+      background: var(--color-background);
+      color: var(--color-muted);
+    }
+
+    .sketch-space + .sketch-space {
+      margin-top: 1rem;
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      border-top: 3px solid var(--color-lime);
+      color: var(--color-muted);
+    }
+
+    @media (min-width: 700px) {
+      body {
+        padding: 2rem;
+      }
+
+      header {
+        padding: 2rem;
+      }
+
+      section {
+        padding: 1.5rem;
+      }
+
+      .swatch-list,
+      .font-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <header>
+    <p class="eyebrow">Individual website project · Site plan</p>
+    <h1>Spinzol Beats</h1>
+    <p>A home for my original beats and licensing inquiries.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="site-name">
+      <h2 id="site-name">Site Name</h2>
+      <p><strong>Spinzol Beats</strong> is the name I use as a beat producer. Using it for the site makes it easy for listeners and potential clients to connect the catalog with my producer identity.</p>
+    </section>
+
+    <section aria-labelledby="site-purpose">
+      <h2 id="site-purpose">Site Purpose</h2>
+      <p>The site will showcase my original beats and help artists find music they may want to license. Each catalog entry will include details such as genre, BPM, mood, and available license or pricing information. Visitors will be able to browse and filter the catalog, save beats they like, and send a licensing inquiry.</p>
+      <p>The planned pages are a home page with featured beats, a full beat catalog, and a contact and licensing page. A separate form action page will display submitted inquiry information and will not count toward the three-page total.</p>
+    </section>
+
+    <section aria-labelledby="scenarios">
+      <h2 id="scenarios">Scenarios</h2>
+      <ul class="scenario-list">
+        <li>How can I find a beat that fits the genre and mood of my project?</li>
+        <li>What are the BPM, price, and license options for this beat?</li>
+        <li>How do I contact Spinzol Beats about licensing a track?</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="color-scheme">
+      <h2 id="color-scheme">Color Scheme</h2>
+      <p>I want the site to feel modern and connected to music production while keeping the catalog clear and readable.</p>
+      <ul class="swatch-list">
+        <li><span class="swatch swatch-background" aria-hidden="true"></span><span><strong>Charcoal · #171717</strong><br>Page background, header, and footer.</span></li>
+        <li><span class="swatch swatch-paper" aria-hidden="true"></span><span><strong>Off-white · #F5F5F0</strong><br>Main text and light content areas.</span></li>
+        <li><span class="swatch swatch-lime" aria-hidden="true"></span><span><strong>Electric lime · #B7F34A</strong><br>Buttons, links, and important highlights.</span></li>
+        <li><span class="swatch swatch-slate" aria-hidden="true"></span><span><strong>Slate gray · #33363A</strong><br>Beat cards, secondary backgrounds, and borders.</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="typography">
+      <h2 id="typography">Typography</h2>
+      <ul class="font-list">
+        <li><span class="heading-example">Aa</span><span><strong>Arial Black, Arial, sans-serif</strong><br>Bold page titles and section headings.</span></li>
+        <li><span class="body-example">Aa</span><span><strong>Arial, Helvetica, sans-serif</strong><br>Body text, navigation, beat details, and form labels.</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="wireframe">
+      <h2 id="wireframe">Wireframe</h2>
+      <p>The assignment requires original black-and-white sketches of the home page at small and large viewport sizes. I will draw these myself and add the sketches here; they are not generated in this plan.</p>
+      <figure class="sketch-space">
+        <figcaption><strong>Small viewport sketch:</strong> add my own home-page wireframe here.</figcaption>
+      </figure>
+      <figure class="sketch-space">
+        <figcaption><strong>Large viewport sketch:</strong> add my own home-page wireframe here.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>This is an initial plan and may change as I develop the project. I will validate the finished page with the W3C Markup Validator, WAVE, Lighthouse, and a color contrast checker.</p>
+  </footer>
+</body>
+</html>

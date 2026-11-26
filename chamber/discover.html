@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Lusaka | Chamber of Commerce</title>
+  <meta name="description"
+        content="Explore eight cultural, historic, educational, and nature destinations in and around Lusaka, Zambia.">
+  <meta name="author" content="Mike Chishala">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chamber of Commerce">
+  <meta property="og:title" content="Discover Lusaka | Chamber of Commerce">
+  <meta property="og:description"
+        content="Explore eight cultural, historic, educational, and nature destinations in and around Lusaka, Zambia.">
+  <meta property="og:image" content="https://bankai-code-op.github.io/wdd231/chamber/images/og-image.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:alt" content="Chamber of Commerce — connecting local businesses">
+  <meta property="og:url" content="https://bankai-code-op.github.io/wdd231/chamber/discover.html">
+  <meta property="og:locale" content="en_US">
+
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css" media="screen and (min-width: 768px)">
+  <link rel="stylesheet" href="styles/discover.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/footer.js" defer></script>
+  <script type="module" src="scripts/discover.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="header-brand">
+      <img src="images/favicon.svg"
+           alt="Chamber of Commerce logo"
+           width="48" height="48"
+           class="header-logo">
+      <div class="header-text">
+        <span class="header-title">Chamber of Commerce</span>
+        <p class="header-tagline">Connecting Local Businesses · Strengthening Our Community</p>
+      </div>
+    </div>
+
+    <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+  </header>
+
+  <nav id="nav-bar" aria-label="Primary navigation">
+    <a href="index.html">Home</a>
+    <a href="directory.html">Directory</a>
+    <a href="join.html">Join</a>
+    <a href="discover.html" class="active" aria-current="page">Discover</a>
+  </nav>
+
+  <main class="discover-main" id="main-content">
+    <section class="discover-intro" aria-labelledby="discover-heading">
+      <p class="section-eyebrow">Explore our community</p>
+      <h1 id="discover-heading">Discover Lusaka</h1>
+      <p>From cultural landmarks and historic sites to wildlife escapes, explore some of the places that make Lusaka and its surroundings special.</p>
+    </section>
+
+    <p class="visit-message" id="visit-message" aria-live="polite"></p>
+
+    <section class="discover-grid" id="discover-cards" aria-label="Places to discover in and around Lusaka">
+      <p class="discover-status" role="status">Loading local destinations…</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentYear"></span> Chamber of Commerce &mdash; Mike Chishala - Lusaka Zambia</p>
+    <p id="lastModified">Last modified: </p>
+  </footer>
+</body>
+</html>

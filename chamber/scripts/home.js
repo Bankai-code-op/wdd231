@@ -9,6 +9,13 @@ const MEMBERSHIP_LEVELS = {
   3: 'Gold Member',
 };
 
+function getWebsiteHost(website) {
+  const url = new URL(website);
+  return url.hostname.endsWith('.example.com')
+    ? null
+    : url.hostname.replace(/^www\./, '');
+}
+
 function createSpotlightCard(member) {
   const card = document.createElement('article');
   card.className = 'spotlight-card';
@@ -30,11 +37,17 @@ function createSpotlightCard(member) {
   const address = document.createElement('address');
   address.textContent = member.address;
 
-  const website = document.createElement('a');
-  website.href = member.website;
-  website.target = '_blank';
-  website.rel = 'noopener noreferrer';
-  website.textContent = new URL(member.website).hostname.replace(/^www\./, '');
+  const hostname = getWebsiteHost(member.website);
+  const website = document.createElement(hostname ? 'a' : 'p');
+  if (hostname) {
+    website.href = member.website;
+    website.target = '_blank';
+    website.rel = 'noopener noreferrer';
+    website.textContent = hostname;
+  } else {
+    website.className = 'website-status';
+    website.textContent = 'Website information coming soon.';
+  }
 
   const level = document.createElement('p');
   level.className = 'spotlight-level';
