@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Spinzol Beats instrumental catalog by genre, mood, and tempo. Save tracks and review their details before making a licensing inquiry.">
+  <meta name="author" content="Mike Chishala">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Beat Catalog | Spinzol Beats">
+  <meta property="og:description" content="Find your sound in the Spinzol Beats catalog: original instrumentals with clear details and licensing options.">
+  <meta property="og:image" content="https://bankai-code-op.github.io/wdd231/spinzol-beats/images/og-image.svg">
+  <meta property="og:url" content="https://bankai-code-op.github.io/wdd231/spinzol-beats/beats.html">
+  <title>Beat Catalog | Spinzol Beats</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/site.css">
+  <script type="module" src="scripts/site.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Spinzol Beats home">
+      <span class="brand-mark" aria-hidden="true">S<span>.</span></span>
+      <span class="brand-name">SPINZOL<span>BEATS</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+      <a href="beats.html" aria-current="page">Beats</a>
+      <a href="licensing.html">Licensing</a>
+      <a class="nav-cta" href="licensing.html#inquiry">Make an inquiry <span aria-hidden="true">↗</span>
+      </a>
+
+    </nav>
+
+  </header>
+  <main id="main-content">
+    <section class="page-hero catalog-hero">
+      <p class="eyebrow"> <span class="live-dot"></span> The catalog · 15 instrumentals</p>
+
+      <h1>A sound for<br><span>what's next.</span></h1>
+
+      <p>Every idea starts somewhere. Find the tempo, texture, and mood that give your next track a direction.</p>
+      <a class="text-link" href="licensing.html">Understand the license options 
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="catalog-toolbar">
+        <div>
+          <p class="eyebrow">Browse all instrumentals</p>
+          <h2 id="catalog-heading">Beat catalog</h2>
+        </div>
+
+        <p class="saved-count" aria-live="polite" aria-atomic="true">
+          <span aria-hidden="true">♡</span> <span data-saved-count>0</span> saved <span class="storage-status" data-storage-status hidden></span></p>
+      </div>
+
+      <div class="filters" aria-label="Catalog filters">
+        <label class="search-label" for="beat-search">Search beats
+          <input id="beat-search" type="search" placeholder="Title, genre, or mood">
+        </label>
+
+        <label for="genre-filter">Genre
+
+          <select id="genre-filter">
+            <option value="all">All genres</option>
+            <option value="afro-fusion">Afro-fusion</option>
+            <option value="afrobeats">Afrobeats</option>
+            <option value="trap-soul">Trap soul</option>
+            <option value="r-and-b">R&amp;B</option>
+            <option value="amapiano">Amapiano</option>
+          </select>
+        </label>
+
+        <label for="mood-filter">Mood
+
+          <select id="mood-filter">
+            <option value="all">All moods</option>
+            <option value="late-night">Late night</option>
+            <option value="uplifting">Uplifting</option>
+            <option value="reflective">Reflective</option>
+            <option value="warm">Warm</option>
+            <option value="focused">Focused</option>
+          </select>
+        </label>
+
+      </div>
+
+      <p class="filter-status" data-filter-status aria-live="polite">Loading beat catalog…</p>
+      <p class="data-status" data-data-status role="status" aria-live="polite"></p>
+      <button class="text-link retry-button" type="button" data-retry-data hidden>Retry loading catalog <span aria-hidden="true">↻</span></button>
+
+      <div class="beat-grid" data-beat-catalog aria-busy="true" hidden>
+
+        <article class="beat-card" id="night-market" data-beat data-genre="afro-fusion" data-mood="late-night" data-search="night market afro-fusion late-night atmospheric city">
+          <div class="beat-art artwork-market" aria-hidden="true">
+            <span class="art-code">SB / 01</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">NIGHT<br>MARKET</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row">
+              <div><p class="eyebrow">Afro-fusion · Late night</p><h3>Night Market</h3>
+              </div>
+              
+              <button class="save-button" type="button" data-save="night-market" aria-pressed="false" aria-label="Save Night Market">♡</button>
+            </div><p class="beat-description">Warm keys and a rolling rhythm for stories that come alive after dark.</p>
+            <dl class="beat-specs">
+              <div>
+
+                <dt>Tempo</dt>
+                <dd>104 BPM</dd>
+              </div>
+
+              <div>
+                <dt>Key</dt>
+                <dd>A minor</dd>
+              </div>
+
+              <div>
+                <dt>From</dt>
+                <dd>$25</dd>
+
+              </div>
+            </dl>
+              <a class="card-link" href="licensing.html?beat=Night%20Market#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+              </a>
+
+            </div>
+        </article>
+
+        <article class="beat-card" id="copper-skies" data-beat data-genre="afrobeats" data-mood="uplifting" data-search="copper skies afrobeats uplifting bright guitar">
+          <div class="beat-art artwork-copper" aria-hidden="true">
+            <span class="art-code">SB / 02</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">COPPER<br>SKIES</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row">
+              <div>
+                <p class="eyebrow">Afrobeats · Uplifting</p>
+                <h3>Copper Skies</h3>
+              </div>
+              
+              <button class="save-button" type="button" data-save="copper-skies" aria-pressed="false" aria-label="Save Copper Skies">♡</button>
+            </div>
+            <p class="beat-description">Bright guitar phrases meet crisp percussion for a sunlit, forward-moving feel.</p>
+            <dl class="beat-specs">
+              <div>
+                <dt>Tempo</dt>
+                <dd>112 BPM</dd>
+              </div>
+
+              <div>
+                <dt>Key</dt>
+                <dd>C major</dd>
+              </div>
+              
+              <div>
+                <dt>From</dt>
+                <dd>$25</dd>
+              </div>
+            </dl>
+
+              <a class="card-link" href="licensing.html?beat=Copper%20Skies#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+              </a>
+
+            </div>
+
+        </article>
+        <article class="beat-card" id="quiet-voltage" data-beat data-genre="trap-soul" data-mood="reflective" data-search="quiet voltage trap soul reflective deep keys">
+          <div class="beat-art artwork-voltage" aria-hidden="true">
+            <span class="art-code">SB / 03</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">QUIET<br>VOLTAGE</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row">
+              <div>
+                <p class="eyebrow">Trap soul · Reflective</p>
+                <h3>Quiet Voltage</h3>
+              </div>
+
+              <button class="save-button" type="button" data-save="quiet-voltage" aria-pressed="false" aria-label="Save Quiet Voltage">♡</button>
+            </div>
+            <p class="beat-description">Deep keys, spacious drums, and a slow pulse for a more personal verse.</p>
+            <dl class="beat-specs">
+              <div>
+                <dt>Tempo</dt>
+                <dd>78 BPM</dd>
+              </div>
+
+              <div>
+                <dt>Key</dt>
+                <dd>F minor</dd>
+              </div>
+
+              <div>
+                <dt>From</dt>
+                <dd>$25</dd>
+              </div>
+
+            </dl>
+            <a class="card-link" href="licensing.html?beat=Quiet%20Voltage#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+        </article>
+
+        <article class="beat-card" id="after-rain" data-beat data-genre="afro-fusion" data-mood="warm" data-search="lusaka after rain afro-fusion warm hopeful">
+          <div class="beat-art artwork-rain" aria-hidden="true">
+            <span class="art-code">SB / 04</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">AFTER<br>RAIN</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row">
+              <div>
+                <p class="eyebrow">Afro-fusion · Warm</p>
+                <h3>Lusaka After Rain</h3>
+              </div>
+
+              <button class="save-button" type="button" data-save="after-rain" aria-pressed="false" aria-label="Save Lusaka After Rain">♡</button>
+            </div>
+            <p class="beat-description">Soft guitar, grounded bass, and a hopeful groove with space to breathe.</p>
+            <dl class="beat-specs">
+              <div>
+                <dt>Tempo</dt>
+                <dd>96 BPM</dd>
+              </div>
+
+              <div>
+                <dt>Key</dt>
+                <dd>D major</dd>
+              </div>
+
+              <div>
+                <dt>From</dt>
+                <dd>$25</dd>
+              </div>
+            </dl>
+
+            <a class="card-link" href="licensing.html?beat=Lusaka%20After%20Rain#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="beat-card" id="window-seat" data-beat data-genre="r-and-b" data-mood="reflective" data-search="window seat r&b reflective mellow keys">
+          <div class="beat-art artwork-window" aria-hidden="true">
+            <span class="art-code">SB / 05</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">WINDOW<br>SEAT</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row"><div>
+              <p class="eyebrow">R&amp;B · Reflective</p>
+              <h3>Window Seat</h3>
+            </div>
+
+            <button class="save-button" type="button" data-save="window-seat" aria-pressed="false" aria-label="Save Window Seat">♡</button>
+          </div>
+          <p class="beat-description">Mellow chords and a restrained pocket made for a late-night confession.</p>
+          <dl class="beat-specs">
+            <div>
+              <dt>Tempo</dt>
+              <dd>84 BPM</dd>
+            </div>
+
+            <div>
+              <dt>Key</dt>
+              <dd>E♭ major</dd>
+            </div>
+            
+            <div>
+              <dt>From</dt>
+              <dd>$25</dd>
+            </div>
+          
+          </dl>
+          <a class="card-link" href="licensing.html?beat=Window%20Seat#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        </article>
+
+        <article class="beat-card" id="bright-lines" data-beat data-genre="amapiano" data-mood="focused" data-search="bright lines amapiano focused log drum clean">
+          <div class="beat-art artwork-lines" aria-hidden="true">
+            <span class="art-code">SB / 06</span>
+            <span class="beat-art-disc"></span>
+            <span class="art-word">BRIGHT<br>LINES</span>
+          </div>
+
+          <div class="beat-details">
+            <div class="beat-title-row">
+              <div>
+                <p class="eyebrow">Amapiano · Focused</p>
+                <h3>Bright Lines</h3>
+              </div>
+
+              <button class="save-button" type="button" data-save="bright-lines" aria-pressed="false" aria-label="Save Bright Lines">♡</button>
+            </div>
+            <p class="beat-description">A buoyant log-drum pattern and clean keys build a confident, open groove.</p>
+            <dl class="beat-specs">
+              <div>
+                <dt>Tempo</dt>
+                <dd>113 BPM</dd>
+              </div>
+
+              <div>
+                <dt>Key</dt>
+                <dd>G minor</dd>
+              </div>
+              
+              <div>
+                <dt>From</dt>
+                <dd>$25</dd>
+              </div>
+            </dl>
+            <a class="card-link" href="licensing.html?beat=Bright%20Lines#inquiry">Ask about this beat <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" data-empty-state hidden>No beats match those filters. Try another genre, mood, or search.</p>
+    </section>
+
+    <dialog class="beat-dialog" id="beat-details" aria-labelledby="dialog-title">
+      <div class="dialog-topline"><p class="eyebrow" data-dialog-genre>
+          </p>
+
+          <button class="dialog-close" type="button" data-dialog-close aria-label="Close beat details">×</button>
+        </div>
+      <h2 id="dialog-title" data-dialog-title></h2>
+      <p data-dialog-description></p>
+      <dl class="beat-specs dialog-specs">
+
+        <div>
+          <dt>Tempo</dt>
+          <dd data-dialog-tempo></dd>
+        </div>
+
+        <div>
+          <dt>Key</dt>
+          <dd data-dialog-key></dd>
+        </div>
+
+        <div>
+          <dt>From</dt>
+          <dd data-dialog-price></dd>
+        </div>
+      </dl>
+      
+      <a class="button button-lime" data-dialog-inquiry href="licensing.html#inquiry">Ask about this beat <span aria-hidden="true">↗</span></a>
+    </dialog>
+
+    <section class="catalog-cta">
+      <p class="eyebrow">Found a direction?</p>
+      <h2>Let's find the right<br><span>way to use it.</span></h2>
+      <a class="button button-lime" href="licensing.html#inquiry">Ask about a license <span aria-hidden="true">↗</span></a>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">S<span>.</span>
+    </span>
+    <span class="brand-name">SPINZOL<span>BEATS</span> </span>
+    </a>
+    <p>Independent instrumentals. Made in Lusaka.</p>
+
+    <nav aria-label="Footer navigation"><a href="beats.html">Beats</a>
+      <a href="licensing.html">Licensing &amp; contact</a>
+      <a href="attributions.html">Attributions</a>
+    </nav>
+
+    <small>© <span data-year></span> Spinzol Beats</small>
+  </footer>
+</body>
+</html>

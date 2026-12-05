@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#292a2b"/><stop offset="1" stop-color="#171717"/></linearGradient>
+    <radialGradient id="disc"><stop stop-color="#b7f34a"/><stop offset=".18" stop-color="#9dce42"/><stop offset=".2" stop-color="#242528"/><stop offset="1" stop-color="#17181a"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#wash)"/>
+  <circle cx="910" cy="315" r="245" fill="none" stroke="#b7f34a" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="910" cy="315" r="192" fill="none" stroke="#b7f34a" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="910" cy="315" r="150" fill="url(#disc)"/>
+  <circle cx="910" cy="315" r="36" fill="#b7f34a"/>
+  <text x="88" y="115" fill="#b7f34a" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="7">INDEPENDENT SOUNDS · LUSAKA, ZAMBIA</text>
+  <text x="82" y="294" fill="#f5f5f0" font-family="Arial,sans-serif" font-size="96" font-weight="900" letter-spacing="-5">SPINZOL</text>
+  <text x="88" y="386" fill="#b7f34a" font-family="Arial,sans-serif" font-size="78" font-weight="900" letter-spacing="5">BEATS</text>
+  <text x="90" y="463" fill="#c5c7c9" font-family="Arial,sans-serif" font-size="25">Original instrumentals. Room to make them yours.</text>
+</svg>
