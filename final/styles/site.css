@@ -1325,6 +1325,21 @@ h2 span {
   background: var(--surface);
 }
 
+.review-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.review-mark {
+  width: 96px;
+  height: 96px;
+  flex: 0 0 96px;
+  border: 1px solid var(--lime);
+  border-radius: 20%;
+}
+
 .review-card h1 {
   margin-bottom: 1rem;
   font-size: clamp(3rem, 8vw, 5rem);
